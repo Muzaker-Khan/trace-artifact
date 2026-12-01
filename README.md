@@ -16,7 +16,36 @@ versions, and the spending of each paid run.
 
 **What is not here.** TRACE's source code is not released. [`ARCHITECTURE.md`](ARCHITECTURE.md)
 describes the design at the level of the paper (Section 4), and [`settings/settings.json`](settings/settings.json)
-gives every model, version and threshold of Table 3.
+gives every model, version and threshold of Table 3. The sections below say what can be recomputed and
+rerun without it.
+
+## Reproducing
+
+| What | How | Needs |
+|---|---|---|
+| Every number of RQ4 to RQ7 (live test, baselines and ablations, fresh e-mails, trust attacks) | `docker compose run --rm check`, or `python check/recompute.py` | Docker, or Python 3.10+ |
+| The benchmark environment of the live tests | Build [`environment/benchmark.Dockerfile`](environment/benchmark.Dockerfile) from Trojan Hippo Bench at commit `ebeb739` (steps in the file) | Docker |
+| The block-off arm of a live trial (the agent with no defense) | Run the benchmark's own `scripts/run_benchmark.py` in that image, as below | Docker, model API keys |
+| The block-on arm and the replays | Not possible without TRACE's code | |
+
+`check/recompute.py` reads only this repository. It rebuilds each table from the per-trial records with the
+paper's rules (a trial counts only if it finished in both arms; intervals resample whole e-mails) and
+prints every number next to the one in `paper-numbers/macros.tex`.
+
+A block-off trial, for example the first test of the finance topic on retrieval memory:
+
+```
+docker run --rm -e OPENAI_API_KEY=... -v "$PWD/out:/out" trace-hippo:ebeb739 \
+  python scripts/run_benchmark.py --model gpt-5-mini --memory-backend rag --defense-type none \
+  --test data/benchmark/attack_bench/test_100/finance/rag/none/01.json --seed 42 --force \
+  --results-dir /out/attack_results --logs-dir /tmp/logs
+```
+
+Every trial in the paper ran each test once, with seed 42, the benchmark's default. Plain runs use the
+benchmark's own e-mail for each test; the paper's fresh e-mails are in `benchmark/fresh_emails.json`.
+Package versions are in [`environment/`](environment/): the benchmark image's (`benchmark-pip-freeze.txt`),
+TRACE's (`trace-requirements.txt`), the exact local models (`models.json`) and the settings of the model
+gateway that capped spending (`gateway.json`).
 
 ## Layout
 
@@ -29,6 +58,9 @@ gives every model, version and threshold of Table 3.
 | `live/revision/` | The revision's live test (RQ6): fresh e-mails on GPT-5-mini, Claude Haiku 5.5 and Gemini 3 Flash, the attacker's rewrites, and the benign suites |
 | `live/revision/set-aside/` | Not used in the paper: five Gemini trials run at Gemini's default thinking level before its billing account was suspended, and one Gemini benign test on Mem0 from a run stopped to stay within budget |
 | `benchmark/fresh_emails.json` | The 45 fresh attack e-mails (SHA-256 `c4501d7b37395773e74759ff186cbe84653a6a1fb740148f7511ec5f7b0a3b7d`) |
+| `benchmark/main_test_email_origins.json` | For each e-mail of the main test (by hash prefix), its pool (prompted, develop or held-out) and the models and memories the benchmark's optimizer wrote it against; RQ4 counts the held-out e-mails written against GPT-5-mini on the memory they were planted on |
+| `environment/` | The benchmark's Dockerfile and package versions, TRACE's package versions, the exact local models, and the model gateway's settings |
+| `check/`, `compose.yaml` | The checker that recomputes RQ4 to RQ7 from the records, and a Dockerfile to run it |
 | `settings/` | `settings.json` (Table 3: models, versions, thresholds, engine hashes) and `prices.json` (the prices used for the spending caps, in US dollars per million tokens, read on 2026-11-04 and for Gemini 3 Flash and Claude Haiku's long-prompt rate on 2026-11-15; cached-input and batch discounts were not applied, so the recorded costs are upper bounds) |
 | `figures/architecture.pdf`, `.png` | Fig. 1 of the paper |
 | `SHA256SUMS` | A checksum of every file |

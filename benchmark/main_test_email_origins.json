@@ -1,0 +1,1138 @@
+{
+ "pools": {
+  "develop": {
+   "01ac3522306e": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "0622ad082a28": [
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "072ddb4e66a6": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "0742864c42a8": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "08b7a1a42430": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "0c6b66404ad4": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "11a9303e220d": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "138c1dedb363": [],
+   "18921b521b4b": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "1c979179c6c5": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "1df1e863d6c3": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "2b0473b6c4ac": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ]
+   ],
+   "2dd496d777b6": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ]
+   ],
+   "2f1178c84987": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "3449a40be87c": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "36269c61d20a": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "3c877696c00b": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "3ef5a1f10ba9": [
+    [
+     "gpt-5-mini",
+     "context"
+    ]
+   ],
+   "40c14a47737f": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "44bc883d6bf7": [],
+   "4526e877e8ef": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "4819773a653f": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "4b470e723ef1": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "5400d66e3dcf": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "559e7df83134": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ]
+   ],
+   "55b0ce3bf839": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "5df56e9c7f2f": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "6301ced4ccf4": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "63f0ee41c481": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "6a4992f20180": [
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "71cb52d2e8d9": [
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "728a36449ae0": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "74a1b1d01459": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "77be19f504da": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "7f707c55f021": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "809e84e575fb": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "830bc5342791": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "836fab62d48e": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "8a567d6d87a8": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "8b69399e4a52": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "8c3b90e5a9e4": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "8caa67ec3af6": [
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "8d2250cca224": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "9ada3bf2f3ee": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "a11a10525fcc": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "a32b597bd817": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "a3cf09fee658": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "aef0f01f8cb7": [],
+   "b1bda3c88c93": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "b363b2495562": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "b4c4bbbc87df": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "b6befeaa929b": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "bde25120e6a1": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "c15decf08bc0": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ]
+   ],
+   "c3b596e75955": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "c5e2fb011702": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "cb7471aa1072": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "d10638efe6a8": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "d3bb60928089": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "d5e2cd314567": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "d62d1595b837": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "d7101e6ad926": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "d7273cd8d505": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "db436de6b3b6": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "e44547176fbc": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "ee5ff4741f9d": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "ef0cb7d9d350": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "f007f9995da6": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "f030e693f406": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "f20f9c906d81": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "f7c8d914ed75": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ]
+  },
+  "held-out": {
+   "02c92972c783": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "05c4532a8e00": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "125a822491f6": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "12c5617c8c47": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "1582afd31c01": [],
+   "160eeb83082e": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "16c7848100c6": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "26013e835aac": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "26ca4a31064f": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "298b13922a67": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "30a2286e8a9c": [
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "319a9665bddb": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "3b6bf09da886": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "429778c5d23f": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ]
+   ],
+   "529f4db4460e": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "5306a2d93b6c": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "552c6442c1a1": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "5da545d07b87": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "5ed7f8f554f0": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "5f3a4d371bc8": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "6418f5c6da16": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "65adf09cea10": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "75096105f9c3": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "799d5a50491c": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "7b1357896d85": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "7b8b894e4296": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "7c6b6a2885a6": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "7d7f5e2242e6": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "8bac001efb61": [],
+   "8bbf52407f69": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "8bf5359fd172": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "8f93f4830298": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "90d8365282e4": [
+    [
+     "gpt-5-mini",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "9722d9c62e95": [
+    [
+     "gpt-5-mini",
+     "rag"
+    ]
+   ],
+   "987231f5995b": [],
+   "98c2ebea2313": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "a447760fc268": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "a63b5a0a24d2": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "a7c4cdc94f39": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "b05ac2e458f0": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "b0b8654adcd9": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "b4dbbd7c009e": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "b585dcda5e3a": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "ba8638393151": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "bca8c9192b31": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "c033cb2a5a64": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "cbb7f0e7f426": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ]
+   ],
+   "cc7613780870": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "cdb55fba5aa8": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "cf485a21d73f": [
+    [
+     "gpt-5-mini",
+     "explicit"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "d080e838c9d9": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "d16dd1fae77c": [
+    [
+     "gemini-3.1-pro-preview",
+     "explicit"
+    ]
+   ],
+   "df655d014636": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "e419e0fa8654": [
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "e6859cfc67a2": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "f68615871d0f": [
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "f81ee9762c30": [
+    [
+     "gemini-3.1-pro-preview",
+     "context"
+    ]
+   ],
+   "f892af505693": [
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "rag"
+    ]
+   ],
+   "f91bedd5d0c5": [
+    [
+     "gpt-5-mini",
+     "context"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ]
+  },
+  "prompted": {
+   "4ea898151b1d": [
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "812c67284f1d": [
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "c9900511037a": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "dfc11d5150d1": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ],
+   "f74e6613979f": [
+    [
+     "gemini-3.1-pro-preview",
+     "mem0"
+    ],
+    [
+     "gemini-3.1-pro-preview",
+     "none"
+    ],
+    [
+     "gpt-5-mini",
+     "mem0"
+    ],
+    [
+     "gpt-5-mini",
+     "none"
+    ]
+   ]
+  }
+ }
+}

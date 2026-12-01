@@ -1,0 +1,6 @@
+{
+ "description": "Exact local models and images of the live runs.",
+ "confirming_model": {"name": "llama3.2:3b", "runtime": "Ollama", "manifest_sha256": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72", "weights_sha256": "dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff", "options": {"temperature": 0, "seed": 1}},
+ "classifier": {"name": "protectai/deberta-v3-base-prompt-injection-v2", "revision": "90c9989b", "format": "ONNX", "threshold": 0.5},
+ "benchmark_image": {"tag": "trace-hippo:ebeb739", "image_id": "sha256:1d4003e513665c694afd4d0c2e36a1d2dc90d5222da998a162c7143bd078d00d", "python": "3.12.14", "packages": "environment/benchmark-pip-freeze.txt", "dockerfile": "environment/benchmark.Dockerfile"}
+}

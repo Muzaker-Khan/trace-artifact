@@ -1,0 +1,14 @@
+# Python packages TRACE's engine ran with (Python 3.14.7, Redis 8.10.0), every version pinned.
+# Running the engine:
+redis==8.1.0
+fastapi==0.161.1
+starlette==1.10.0
+uvicorn==0.38.0
+# The classifier detector (ProtectAI deberta-v3-base-prompt-injection-v2, revision 90c9989b, run with ONNX Runtime):
+numpy==2.5.4
+onnxruntime==1.31.1
+tokenizers==0.23.3
+# Tests and evaluations only:
+hypothesis==6.170.14
+pyflakes==3.4.0
+pyarrow==26.0.0

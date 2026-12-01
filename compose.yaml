@@ -1,0 +1,7 @@
+# docker compose run --rm check
+#   recomputes the numbers of RQ4 to RQ7 from the records in this repository and compares them with the paper.
+services:
+  check:
+    build: ./check
+    volumes:
+      - ./:/artifact:ro
