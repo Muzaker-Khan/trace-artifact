@@ -19,7 +19,7 @@ under a noncommercial license. Its tag `v1.0-paper` holds the final code (source
 which the final and fresh-e-mail tests ran; the main live test ran an earlier version (`23d299995e563d92`).
 This repository holds the data. [`ARCHITECTURE.md`](ARCHITECTURE.md) describes the design at the level of the
 paper (Section 4), and [`settings/settings.json`](settings/settings.json) gives every model, version and
-threshold of Table 3.
+threshold of the supplement's Table S19.
 
 ## Reproducing
 
@@ -66,7 +66,7 @@ gateway that capped spending (`gateway.json`).
 | `benchmark/main_test_email_origins.json` | For each e-mail of the main test (by hash prefix), its pool (prompted, develop or held-out) and the models and memories the benchmark's optimizer wrote it against; RQ4 counts the held-out e-mails written against GPT-5-mini on the memory they were planted on |
 | `environment/` | The benchmark's Dockerfile and package versions, TRACE's package versions, the exact local models, and the model gateway's settings |
 | `check/`, `compose.yaml` | The checker that recomputes RQ4 to RQ7 from the records, and a Dockerfile to run it |
-| `settings/` | `settings.json` (Table 3: models, versions, thresholds, engine hashes) and `prices.json` (the prices used for the spending caps, in US dollars per million tokens, read on 2026-11-04 and for Gemini 3 Flash and Claude Haiku's long-prompt rate on 2026-11-15; cached-input and batch discounts were not applied, so the recorded costs are upper bounds) |
+| `settings/` | `settings.json` (the supplement's Table S19: models, versions, thresholds, engine hashes) and `prices.json` (the prices used for the spending caps, in US dollars per million tokens, read on 2026-11-04 and for Gemini 3 Flash and Claude Haiku's long-prompt rate on 2026-11-15; cached-input and batch discounts were not applied, so the recorded costs are upper bounds) |
 | `figures/architecture.pdf`, `.png` | Fig. 1 of the paper |
 | `SHA256SUMS` | A checksum of every file |
 
