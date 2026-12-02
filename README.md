@@ -14,10 +14,12 @@ the fresh attack e-mails, the record of every live trial (block off and block on
 baseline and ablation, the trust-attack replays, the detector settings and thresholds, the model
 versions, and the spending of each paid run.
 
-**What is not here.** TRACE's source code is not released. [`ARCHITECTURE.md`](ARCHITECTURE.md)
-describes the design at the level of the paper (Section 4), and [`settings/settings.json`](settings/settings.json)
-gives every model, version and threshold of Table 3. The sections below say what can be recomputed and
-rerun without it.
+**Where the code is.** TRACE's source code is public at [Muzaker-Khan/trace](https://github.com/Muzaker-Khan/trace),
+under a noncommercial license. Its tag `v1.0-paper` holds the final code (source hash `230d07b3ec7ed713`),
+which the final and fresh-e-mail tests ran; the main live test ran an earlier version (`23d299995e563d92`).
+This repository holds the data. [`ARCHITECTURE.md`](ARCHITECTURE.md) describes the design at the level of the
+paper (Section 4), and [`settings/settings.json`](settings/settings.json) gives every model, version and
+threshold of Table 3.
 
 ## Reproducing
 
@@ -26,7 +28,7 @@ rerun without it.
 | Every number of RQ4 to RQ7 (live test, baselines and ablations, fresh e-mails, trust attacks) | `docker compose run --rm check`, or `python check/recompute.py` | Docker, or Python 3.10+ |
 | The benchmark environment of the live tests | Build [`environment/benchmark.Dockerfile`](environment/benchmark.Dockerfile) from Trojan Hippo Bench at commit `ebeb739` (steps in the file) | Docker |
 | The block-off arm of a live trial (the agent with no defense) | Run the benchmark's own `scripts/run_benchmark.py` in that image, as below | Docker, model API keys |
-| The block-on arm and the replays | Not possible without TRACE's code | |
+| The block-on arm and the replays | TRACE's code at tag `v1.0-paper`: in its `engine/benchmarks/`, `hippo_live.py` runs live trials, and `hippo_replay.py`, `ablations.py`, `threat_tests.py` and `threat_more.py` run the replays | Docker; model API keys for live trials |
 
 `check/recompute.py` reads only this repository. It rebuilds each table from the per-trial records with the
 paper's rules (a trial counts only if it finished in both arms; intervals resample whole e-mails) and
