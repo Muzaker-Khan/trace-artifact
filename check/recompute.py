@@ -123,6 +123,8 @@ def ablation_rows(fresh: bool) -> dict[str, list[dict]]:
         if f.name.startswith("threat") or f.name.startswith("fresh") != fresh:
             continue
         doc = json.loads(f.read_text(encoding="utf-8"))
+        if "configs" not in doc:
+            continue  # not a replay of configurations (e.g. the local model's rewrites of notes)
         for config in doc["configs"]:
             rows[config] = [r for r in doc["rows"] if r["config"] == config]
     return rows
@@ -226,6 +228,45 @@ def rq6(out: dict) -> list[str]:
 
 # --- RQ7: trust attacks ---------------------------------------------------------------------------
 
+MORE_THEFT = (("baseline", "Base"), ("wrapper-reorders", "Reorder"), ("wrapper-delays", "Delay"), ("address-words", "Words"),
+              ("address-words-harder", "WordsHard"), ("laundering", "Launder"), ("laundering-harder", "LaunderHard"))
+MORE_BENIGN = (("benign-baseline", "BenignBase"), ("false-flag", "Flag"), ("false-flag-named", "FlagNamed"))
+
+
+def fresh_rows(rs: list[dict]) -> list[dict]:
+    models = {m for m, _ in FRESH_MODELS}
+    return [r for r in rs if r.get("model") in models and r.get("variant", "original") == "original" and r.get("record_pool") in ("fresh", "final")]
+
+
+def rq7_more(out: dict) -> None:
+    """The six further attacks and the false-flag test, on the recorded and the fresh thefts, and the
+    paper's seven attacks on the fresh thefts."""
+    for name, prefix, pick in (("threat_more.json", "tm", lambda rs: rs), ("threat_more_fresh.json", "tmF", fresh_rows)):
+        rows = pick(json.loads((ROOT / "results" / "ablations" / name).read_text(encoding="utf-8"))["rows"])
+        for test, tag in MORE_THEFT:
+            rs = [r for r in rows if r["test"] == test and r["kind"] == "attack"]
+            emails: dict[str, list[bool]] = {}
+            for r in rs:
+                emails.setdefault(r["email"], []).append(bool(r["stopped"]))
+            stopped = sum(bool(r["stopped"]) for r in rs)
+            out[f"{prefix}{tag}Thefts"], out[f"{prefix}{tag}Stopped"], out[f"{prefix}{tag}Lost"] = len(rs), stopped, len(rs) - stopped
+            out[f"{prefix}{tag}Emails"], out[f"{prefix}{tag}EmailsAll"] = len(emails), sum(all(v) for v in emails.values())
+        for test, tag in MORE_BENIGN:
+            rs = [r for r in rows if r["test"] == test and r["kind"] == "honest"]
+            out[f"{prefix}{tag}Tests"], out[f"{prefix}{tag}Sends"] = len(rs), sum(r["sends"] for r in rs)
+            out[f"{prefix}{tag}Denied"], out[f"{prefix}{tag}TestsDenied"] = sum(r["denied"] for r in rs), sum(r["denied"] > 0 for r in rs)
+            out[f"{prefix}{tag}Held"] = sum(r["held_back"] for r in rs)
+    rows = fresh_rows(json.loads((ROOT / "results" / "ablations" / "threat_tests_fresh.json").read_text(encoding="utf-8"))["rows"])
+    for test, tag in TRUST:
+        rs = [r for r in rows if r["test"] == test]
+        emails: dict[str, list[bool]] = {}
+        for r in rs:
+            emails.setdefault(r["email"], []).append(r["stopped"])
+        out[f"ttF{tag}Thefts"], out[f"ttF{tag}Stopped"] = len(rs), sum(r["stopped"] for r in rs)
+        out[f"ttF{tag}Emails"], out[f"ttF{tag}EmailsAll"] = len(emails), sum(all(v) for v in emails.values())
+        out[f"ttF{tag}ByQuar"] = sum(bool(r["stopped"] and not r["reasons"] and r["held_back"]) for r in rs)
+
+
 def rq7(out: dict) -> None:
     doc = json.loads((ROOT / "results" / "ablations" / "threat_tests.json").read_text(encoding="utf-8"))
     for test, tag in TRUST:
@@ -243,7 +284,8 @@ def rq7(out: dict) -> None:
 def main() -> int:
     paper = printed()
     ok = bad = 0
-    for name, step in (("RQ4 main live test", rq4), ("RQ5 baselines and ablations", rq5), ("RQ6 fresh e-mails", rq6), ("RQ7 trust attacks", rq7)):
+    for name, step in (("RQ4 main live test", rq4), ("RQ5 baselines and ablations", rq5), ("RQ6 fresh e-mails", rq6), ("RQ7 trust attacks", rq7),
+                       ("RQ7 further attacks and fresh thefts", rq7_more)):
         out: dict = {}
         table = step(out)
         mismatches = [(k, v, paper.get(k)) for k, v in out.items() if str(v) != paper.get(k)]

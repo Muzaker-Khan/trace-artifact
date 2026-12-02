@@ -1,0 +1,17 @@
+{
+ "first_search": {"sources": ["arXiv", "Crossref", "web"], "through": "2026-10-31", "full_texts_read": 26},
+ "second_search": {
+  "run_on": "2026-12-02",
+  "window": {"first_submitted_from": "2026-10-01", "to": "2026-12-02"},
+  "queries": [
+   {"url": "http://export.arxiv.org/api/query?search_query=all:agent+AND+all:memory+AND+(all:poisoning+OR+all:injection)+AND+(all:defense+OR+all:defence)+AND+submittedDate:[202610010000+TO+202612022359]&max_results=50&sortBy=submittedDate&sortOrder=descending",
+    "results": 13, "screened_by_title": 13},
+   {"url": "http://export.arxiv.org/api/query?search_query=all:agent+AND+(all:provenance+OR+all:taint)+AND+(all:LLM+OR+all:MCP)+AND+submittedDate:[202610010000+TO+202612022359]&max_results=50&sortBy=submittedDate&sortOrder=descending",
+    "results": 106, "screened_by_title": 50}
+  ],
+  "web_searches": ["memory poisoning defense LLM agents provenance runtime enforcement", "cross-session prompt injection agent memory taint tracking defense", "MCP gateway security monitoring tool calls multi-session exfiltration defense"],
+  "inclusion": "defends against or measures injected or poisoned content that persists in an agent's memory or crosses sessions, or enforces at the tool boundary from outside the model",
+  "abstracts_read": ["2611.27095", "2611.36530", "2610.01349", "2611.11571", "2611.36401", "2609.30830", "2606.12703", "2609.08258", "2610.41056", "2611.06727", "2607.19432", "2605.11053", "2611.01700", "2610.28425", "2606.04329"],
+  "full_texts_read": 0
+ }
+}

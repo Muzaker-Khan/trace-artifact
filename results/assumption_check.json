@@ -1,0 +1,12 @@
+{
+ "trials": 2203,
+ "events": 194148,
+ "late_beyond_limit": 1,
+ "trials_with_late": 1,
+ "out_of_order_in_session": 7,
+ "gaps_beyond_idle": 5,
+ "worst_late_s": 3.1909196376800537,
+ "longest_gap_s": 10390.312564611435,
+ "disorder_limit_s": 2.0,
+ "idle_limit_s": 3600.0
+}

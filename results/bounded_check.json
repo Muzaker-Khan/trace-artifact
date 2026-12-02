@@ -1,0 +1,44 @@
+{
+ "bound": {
+  "sessions": 2,
+  "operations_per_session": [
+   1,
+   3
+  ],
+  "operations": [
+   [
+    "inject"
+   ],
+   [
+    "read",
+    0
+   ],
+   [
+    "write",
+    0
+   ],
+   [
+    "cred"
+   ],
+   [
+    "send_ext"
+   ]
+  ],
+  "agent_layouts": 2,
+  "timings": [
+   "interleaved",
+   "apart"
+  ],
+  "partitions_divided": 2,
+  "division_keys": [
+   "session",
+   "agent"
+  ]
+ },
+ "streams": 96100,
+ "with_alerts": 26379,
+ "undivided_orders": 817150,
+ "divided_interleavings": 17481776,
+ "counterexamples": 0,
+ "seconds": 4585
+}
